@@ -24,7 +24,5 @@ $ echo $USER
 "ahora podras usar sudo"
 
 
-
- El usuario root en GNU/Linux es el usuario que tiene acceso y permisos de todo el sistema.
- Los usuarios normales (Usuario No root )no tienen este acceso por razones de seguridad en GNU/Linux
-
+usuario no root ( es el usuario que aparece $ ese simbolo en la Terminal )
+y el Usuario root ( aparece ese simbolos # en la Terminal )
